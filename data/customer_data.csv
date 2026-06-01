@@ -1,0 +1,11 @@
+customer_id,name,email,ltv,purchase_count,preferred_category,last_purchase_days_ago
+1,Alice Vance,alice@example.com,1250.00,24,Tech,5
+2,Bob Miller,bob@example.com,45.00,1,Fashion,180
+3,Charlie Brown,charlie@example.com,320.00,8,Home,12
+4,Diana Ross,diana@example.com,750.00,15,Tech,3
+5,Ethan Hunt,ethan@example.com,15.00,1,Books,220
+6,Fiona Gallagher,fiona@example.com,610.00,11,Fashion,20
+7,George Costanza,george@example.com,85.00,2,Books,95
+8,Hannah Abbott,hannah@example.com,1420.00,28,Home,8
+9,Ian Malcolm,ian@example.com,90.00,3,Tech,110
+10,Julia Roberts,julia@example.com,1800.00,35,Fashion,2
