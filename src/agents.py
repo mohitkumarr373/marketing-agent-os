@@ -1,8 +1,7 @@
 import os
 import yaml
 from dotenv import load_dotenv
-from crewai import Agent, Task, Crew, Process
-from langchain_openai import ChatOpenAI
+from crewai import Agent, Task, Crew, Process, LLM
 
 load_dotenv()
 
@@ -18,7 +17,7 @@ class MarketingCrewManager:
         self.agents_config = self._load_yaml(self.agents_config_path)
         self.tasks_config = self._load_yaml(self.tasks_config_path)
         
-        # Configure LLM
+        # Configure LLM using CrewAI's native LLM class
         model_name = os.getenv("MODEL_NAME", "gpt-4o-mini")
         api_key = os.getenv("OPENAI_API_KEY")
         
@@ -27,9 +26,9 @@ class MarketingCrewManager:
             print("[Warning] OPENAI_API_KEY is not configured. Running with mock/empty key configuration.")
             api_key = "mock-key"
             
-        self.llm = ChatOpenAI(
+        self.llm = LLM(
             model=model_name,
-            openai_api_key=api_key,
+            api_key=api_key,
             temperature=0.7
         )
 
